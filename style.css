@@ -1,0 +1,60 @@
+h4 {color: hsl(75, 94%, 57%);
+    font-size: 18px;
+    margin: 0;}
+h3 {color: hsl(0, 0%, 100%);
+font-size: 18px;
+margin: 8px 0;}
+p {color: hsl(0, 0%, 100%);
+font-size: 14px;
+font-family: 'Inter', sans-serif;
+font: bold 14px 'Inter', sans-serif;
+margin-bottom: 20px;}
+::backdrop {background-color: hsl(0, 0%, 8%);}
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: hsl(0, 0%, 22%);
+}
+.image-container {
+    padding: 20px;
+    box-sizing: border-box;
+}
+.profile-image {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+.card {
+    background-color: hsl(0, 0%, 20%);
+    padding: 30px 20px;
+    border-radius: 10px;
+    width: 320px;
+    text-align: center;
+    box-shadow: 10px 10px 25px rgba(0, 0, 0, 0.2);
+}
+.btn {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    background-color: hsl(0, 0, 10%);
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+.btn:hover {
+    background-color: hsl(75, 94%, 57%);
+    color: hsl(0, 0, 8%);
+}
+@media (max-width: 400px) {
+    .card {
+        width: 90%;
+        }
+    }

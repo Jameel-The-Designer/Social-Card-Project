@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "../../Learning JS"
+		},
+		{
+			"path": "../../Advancing in HTML & CSS"
+		},
+		{
+			"path": ".."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "Social Card Project"
+	}
+}
